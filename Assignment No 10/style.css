@@ -1,0 +1,94 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar {
+    background-color: #263747;
+    padding: 20px;
+    text-align: right;
+}
+
+.navbar h2 {
+    color: white;
+    float: left;
+    margin: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.home {
+    background-color: #20c997;
+    color: white;
+    text-align: center;
+    padding: 70px;
+}
+
+.home img {
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+.home h1 {
+    font-size: 40px;
+}
+
+.portfolio {
+    text-align: center;
+    padding: 40px;
+}
+
+.box {
+    background-color: #20b6b4;
+    display: inline-block;
+    width: 25%;
+    padding: 25px;
+    margin: 10px;
+    color: white;
+}
+
+.about {
+    background-color: #20c997;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.contact {
+    text-align: center;
+    padding: 50px;
+}
+
+input {
+    width: 300px;
+    padding: 12px;
+}
+
+textarea {
+    width: 300px;
+    padding: 12px;
+}
+
+button {
+    background-color: #20c997;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+}
+
+.footer {
+    background-color: #263747;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
