@@ -1,0 +1,205 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+}
+
+.navbar {
+    background-color: #172554;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.links a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero a {
+    background-color: white;
+    color: #2563eb;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero a:hover {
+    background-color: #dbeafe;
+}
+
+.section {
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.section h2 {
+    font-size: 30px;
+    color: #172554;
+}
+
+.section p {
+    color: #555;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 10px lightgray;
+}
+
+.card:hover {
+    background-color: #dbeafe;
+}
+
+.card h3 {
+    color: #2563eb;
+}
+
+.box {
+    background-color: white;
+    padding: 25px;
+    width: 150px;
+    border-radius: 8px;
+    box-shadow: 0px 3px 10px lightgray;
+}
+
+.first {
+    background-color: #bfdbfe;
+}
+
+.second {
+    background-color: #bbf7d0;
+}
+
+.third {
+    background-color: #fde68a;
+}
+
+.last {
+    background-color: #fecaca;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+button {
+    padding: 15px 25px;
+    margin: 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn1 {
+    background-color: #2563eb;
+}
+
+.btn1:hover {
+    background-color: #172554;
+}
+
+.btn2 {
+    background-color: #16a34a;
+}
+
+.btn2:hover {
+    background-color: #14532d;
+}
+
+.btn3 {
+    background-color: #9333ea;
+}
+
+.btn3:hover {
+    background-color: #581c87;
+}
+
+.tooltip {
+    display: inline-block;
+    background-color: #172554;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.tooltiptext {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    bottom: 120%;
+    left: 0;
+    display: none;
+    width: 180px;
+}
+
+.tooltip:hover .tooltiptext {
+    display: block;
+}
+
+.form input {
+    padding: 15px;
+    width: 220px;
+    margin: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.form input:focus {
+    border: 2px solid blue;
+    outline: none;
+    background-color: #eff6ff;
+}
+
+.footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer p {
+    color: #dbeafe;
+}
